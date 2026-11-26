@@ -99,7 +99,6 @@ export const CHARACTERS: GameCharacter[] = [
     spriteImage: jackalSprites,
     background: jackalBackground,
     mobileBackground: mobileJackalBackground,
-    backgroundPosition: '75% center',
     spritePositions: {
       'top-left': { row: 0, col: 0 },
       'top-right': { row: 0, col: 1 },
